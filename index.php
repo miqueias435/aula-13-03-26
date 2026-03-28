@@ -25,6 +25,8 @@
     <input type="checkbox"name="adicionais[]" value="queijo"> Queijo<br>
     <input type="checkbox"name="adicionais[]" value="bacon"> Bacon<br>
     <input type="checkbox"name="adicionais[]" value="ovo"> Ovo<br><br>
+    <input type="checkbox"name="adicionais[]" value="molho verde"> molho verde<br><br>
+
     Quantidade:<br>
     <input type="number"name="quantidade"><br><br>
 
